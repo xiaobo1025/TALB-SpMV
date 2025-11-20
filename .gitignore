@@ -1,0 +1,10 @@
+*.txt
+*.mtx
+*.mtx
+*.txt
+build/
+*.o
+*.out
+*.exe
+*.so
+*.log
